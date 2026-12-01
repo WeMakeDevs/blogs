@@ -1,4 +1,3 @@
-
 ---
 title: "Cloud Native Hackathon: 264 Builders and 112 Team Projects on Day 0 of KubeCon NA 2026"
 description: "The Cloud Native Hackathon was a one-day hackathon run by WeMakeDevs on Day 0 of KubeCon + CloudNativeCon North America 2026 in Salt Lake City. On November 9, 2026, 264 builders from over 130 companies formed teams and shipped 112 projects using Sonar, Dash0, Radar and Elasticsearch. Kelsey Hightower spent the day with the teams and led a 12-person judging panel."
