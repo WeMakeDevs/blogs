@@ -52,7 +52,7 @@ A volunteer on a blanket drive might have eight addresses in a spreadsheet and f
 
 In one over of gully cricket there’s usually one shot somebody wants to see again. A first version could turn a teammate’s timestamp and a phone recording into a clip the hitter can open before walking home. There’s room to try automatic detection once the clip works. [Browse more Winter Hacks project ideas](https://www.wemakedevs.org/aws/winter).
 
-![Three Winter Hacks ideas inspired by First Commit winners. Adapt Suraksha to check in on grandparents during cold waves, turn Beacon Night Shift into a fog-delay alert, or make a winter safety game inspired by CampusEvac.](images/announcing-winter-hacks/winter-hacks-project-ideas.png)
+![Three Winter Hacks ideas inspired by First Commit winners. Adapt Suraksha to check in on grandparents during cold waves, turn Beacon Night Shift into a fog-delay alert, or make a winter safety game inspired by CampusEvac.](images/announcing-winter-hacks/winter-hacks-project-ideas-landscape.webp)
 
 ## An open theme with one AWS requirement
 
@@ -70,7 +70,7 @@ AWS Builder Center has free hands-on workshops and eight-hour sandboxes you can 
 
 Start your student verification early. Completing it and setting up your profile gets you a year of AWS Skill Builder, and you can earn more AWS credits and a foundational certification voucher as you collect badges. Those are worth having even if you’ve never entered a hackathon before. [Start AWS student verification](https://bit.ly/abc-verify) · [See how student rewards work](https://builder.aws.com/faq).
 
-![AWS Builder Center student rewards. Verification and profile setup unlock one year of Skill Builder. Students can earn additional AWS credits and a foundational certification voucher through badges.](images/announcing-winter-hacks/winter-hacks-builder-center.png)
+![AWS Builder Center student rewards. Verification and profile setup unlock one year of Skill Builder. Students can earn additional AWS credits and a foundational certification voucher through badges.](images/announcing-winter-hacks/winter-hacks-student-perks-landscape.webp)
 
 ## What the Amazon fast track means
 
@@ -80,7 +80,7 @@ For up to **10 eligible students** from shortlisted projects, the project can st
 
 The eight winning teams share **₹10 lakh worth of AWS credits**. First place gets **US$3,000**, and second through eighth get **US$1,000 each**. Everyone who submits gets a certificate, and standout projects will appear in the WeMakeDevs wrap-up. [See the prize breakdown](https://www.wemakedevs.org/aws/winter).
 
-![Winter Hacks prizes in AWS credits. First place receives $3,000. Second through eighth receive $1,000 each.](images/announcing-winter-hacks/winter-hacks-prizes.png)
+![Winter Hacks prizes in AWS credits. First place receives $3,000. Second through eighth receive $1,000 each.](images/announcing-winter-hacks/winter-hacks-prizes-landscape.webp)
 
 ## How the four days work
 
