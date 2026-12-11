@@ -3,7 +3,7 @@ title: "Environmental Hacks Recap: What India Built for the Planet"
 description: "Four days of building across India and a full Build Day in Delhi with the AWS team. A look back at the second stop of the Bharat Builds Tour, in collaboration with AWS Builder Center."
 datePublished: 2026-12-11
 author: kunal-kushwaha
-tags: ["hackathon", "wemakedevs", "aws","winterhacks"]
+tags: ["hackathon", "wemakedevs", "aws", "winterhacks"]
 ---
 
 
