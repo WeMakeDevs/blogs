@@ -74,11 +74,7 @@ Pick a provider in Tirion and ask it to write a function that compares two lists
 
 Push the initial commit to a public GitHub repo, then [import the repo into SonarQube Cloud](https://docs.sonarsource.com/sonarqube-cloud/getting-started/github). If automatic analysis is available, use the GitHub integration. Otherwise, follow the project’s CI instructions. Check that SonarQube can see `main` and that the analysis is for the commit you just pushed.
 
-In Tirion’s terminal app, run the command below. In the desktop app, open **Config → Vortex**. Sign in and select the SonarQube project you just imported. If the connection fails, the [WeMakeDevs Discord](https://discord.gg/wemakedevs) has a help channel for Tirion.
-
-```text
-/config vortex
-```
+Use **TDM** to connect Tirion to SonarQube. Sign in and select the project you just imported. If the connection fails, the [WeMakeDevs Discord](https://discord.gg/wemakedevs) has a help channel for Tirion.
 
 Once both tools point at the same repo, have Tirion make a small change on a branch and look at what SonarQube reports. Keep the commit and the result handy for your demo. On submission day, judges need the passing gate on `main`.
 
